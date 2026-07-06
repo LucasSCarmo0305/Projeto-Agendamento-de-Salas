@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservar Salas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Reservar Salas</h1>
+
+        <form id="formAgendamento">
+            <label for="nomeAluno">Nome do Aluno:</label>
+            <input type="text" id="nomeAluno" required placeholder="Digite seu nome">
+
+            <label for="salaId">Selecione a Sala:</label>
+            <select id="salaId" required>
+                <option value="1">Laboratório de Informática 01</option>
+                <option value="2">Sala de Estudos 02</option>
+                <option value="3">Auditório Principal</option>
+            </select>
+
+            <label for="data">Data:</label>
+            <input type="date" id="data" required>
+
+            <label for="horario">Horário:</label>
+            <input type="time" id="horario" required>
+
+            <button type="submit">Confirmar Reserva</button>
+        </form>
+
+        <hr>
+
+        <h2>Reservas Ativas</h2>
+
+        <div style="margin-bottom: 15px;">
+            <input type="text" id="campoPesquisa" placeholder="Pesquisar por nome do aluno..." oninput="pesquisarAgendamentos()">
+        </div>
+
+        <ul id="listaAgendamentos">
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
